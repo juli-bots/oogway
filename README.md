@@ -14,6 +14,8 @@
   <img src="imagenes/oogway-pista.gif" width="230" alt="OOGWAY en la pista de pruebas">
 </p>
 
+<p align="center"><a href="https://vt.tiktok.com/YSJ2MW255F/">Ver el video completo en TikTok</a></p>
+
 OOGWAY es mi seguidor de línea sin turbina, del POLARIS TEAM. El nombre viene del maestro tortuga de Kung Fu Panda. Este repositorio es la **placa base**, que hace de chasis: los motores N20 van en los extremos de la PCB con soportes impresos en 3D, y de ahí salen dos varillas de carbono de 15 cm y 2 mm de diámetro hasta la regleta de sensores. La regleta de 16 sensores es otro proyecto y va en su propio repositorio.
 
 | | |
