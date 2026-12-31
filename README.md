@@ -14,7 +14,7 @@
   <img src="imagenes/oogway-pista.gif" width="230" alt="OOGWAY en la pista de pruebas">
 </p>
 
-OOGWAY es mi seguidor de línea sin turbina, del POLARIS TEAM. El nombre viene del maestro tortuga de Kung Fu Panda. Este repositorio es la **placa base**, que hace de chasis: los motores van atornillados en los extremos de la PCB y de ahí salen dos varillas de carbono hasta la regleta de sensores. La regleta de 16 sensores es otro proyecto y va en su propio repositorio.
+OOGWAY es mi seguidor de línea sin turbina, del POLARIS TEAM. El nombre viene del maestro tortuga de Kung Fu Panda. Este repositorio es la **placa base**, que hace de chasis: los motores N20 van en los extremos de la PCB con soportes impresos en 3D, y de ahí salen dos varillas de carbono de 15 cm y 2 mm de diámetro hasta la regleta de sensores. La regleta de 16 sensores es otro proyecto y va en su propio repositorio.
 
 | | |
 |---|---|
@@ -23,8 +23,10 @@ OOGWAY es mi seguidor de línea sin turbina, del POLARIS TEAM. El nombre viene d
 | Controlador de motores | 2× Infineon IFX9201SG |
 | Batería | Tattu LiPo 2S 300 mAh 75C |
 | Sensores | Regleta de 16 sensores multiplexada, conectada por FFC |
+| Chasis | La misma PCB, soportes impresos en 3D para los N20 y 2 varillas de carbono de 15 cm × 2 mm |
 | Peso | 68 g sin batería |
 | Placa | 128.4 × 40 mm, 2 capas |
+| Programación | Por UART con un conversor USB-serial |
 
 <img src="imagenes/titulo-componentes.svg" width="100%" alt="Componentes">
 
@@ -73,7 +75,7 @@ Los nombres de pin son los de Arduino, que es como está escrito el firmware. La
 
 <img src="imagenes/titulo-firmware.svg" width="100%" alt="Firmware">
 
-El código está en [`firmware/OOGWAY_1.0`](firmware/OOGWAY_1.0/OOGWAY_1.0.ino) y se carga desde el IDE de Arduino como si fuera un Arduino Nano (ATmega328P a 16 MHz).
+El código está en [`firmware/OOGWAY_1.0`](firmware/OOGWAY_1.0/OOGWAY_1.0.ino) y se carga desde el IDE de Arduino como si fuera un Arduino Nano (ATmega328P a 16 MHz), con un conversor USB-serial conectado al header UART (RESET, TX, RX, 5V, GND). El monitor serie a 115200 baudios muestra la lectura de los 16 sensores, la posición de la línea y el PWM de cada motor, y sirve para calibrar el umbral.
 
 1. El robot espera hasta que el módulo de arranque pone START en alto.
 2. Recorre los 16 canales del multiplexor y lee cada sensor por A4. Los que detectan la línea suman su posición, de -8 a 8.
@@ -135,7 +137,7 @@ oogway/
 │   ├── OOGWAY_1.0/              código del seguidor
 │   └── Prueba_Registros/
 ├── modelos-3d/
-│   ├── Bracket_Oogway.stl       pieza impresa en 3D
+│   ├── Bracket_Oogway.stl       soporte del motor N20 (se imprimen 2)
 │   └── PCB_simulation.stl       modelo 3D de la placa
 └── imagenes/
 ```
