@@ -1,0 +1,18 @@
+﻿#,Cantidad,Valor / Descripción,Designadores,Footprint,Número de parte (MPN),Fabricante,LCSC,Nota
+1,2,220uF 25V electrolítico,"C1,C2",CAP-TH D6.3 P2.50,KM221M025E110A,CapXon,C59416,
+2,1,47uF 50V electrolítico,C5,CAP-TH D6.3 P2.50,KM470M050E110A,CapXon,C59405,Corregido: en el proyecto tenía el código del de 220 uF
+3,4,100nF 25V X7R,"C4,C6,C7,C8",C0805,0805B104M250CT,Walsin,C163183,
+4,1,220nF X7R,C3,C0805,—,—,—,Revisar: en el proyecto tiene el código del de 100 nF; elegir uno de 220 nF en 0805
+5,2,100nF 50V X7R,"C9,C10",C0603,CC0603KRX7R9BB104,YAGEO,C14663,Corregido: en el proyecto tenían un código de 100 pF
+6,1,Resonador cerámico 16MHz,X1,SMD 3.2x1.3,CSTCE16M0V13C99-R0,Murata,C118038,
+7,1,Microcontrolador,U1,TQFP-32,ATMEGA328P-AU,Microchip,C14877,
+8,1,Regulador 5V 1A,U5,SOT-223,AMS1117-5.0,AMS,C6187,Corregido: en el proyecto tenía el código del AMS1117-1.8
+9,2,Driver puente H 6A,"IFX_A1,IFX_B1",PG-DSO-12-17,IFX9201SGAUMA1,Infineon,C112633,Corregido: faltaba el número de parte
+10,5,LED 0603,"LED3,LED4,LED5,LED6,LED7",LED0603,XL-1608SURC-06,XINGLIGHT,C965799,
+11,6,1kΩ 1%,"R1,R2,R3,R4,R5,R10",R0603,RC0603FR-071KL,YAGEO,C22548,
+12,2,Pulsador SMD,"SW0,SW1",KEY-SMD 6.1x3.8,SW_PB_ESW_1,—,C9900009156,"Revisar: es un código de librería de EasyEDA, confirmar en LCSC antes de pedir"
+13,1,Conector FPC 8 pines 0.5mm (regleta),FPC1,FFC-SMD 0.5mm 8P,FFC05001-08SBA124W5M,TXGA,C456419,
+14,1,Header 1x5 2.54mm (UART),H1,HDR-TH 5P 2.54,PZ2.54-1X5P-H25,JXTCONN,C42431812,
+15,1,Header 2x3 2.54mm (ISP),U10,HDR-TH 2x3 2.54,—,—,C9900024418,Revisar: es un código de librería de EasyEDA
+16,1,Header 1x4 2.54mm (módulo de arranque),M1,HDR-TH 4P 2.54,—,—,—,Cualquier header macho de 2.54 mm
+17,1,Conector de batería 1x2 2.54mm,VIN1,HDR-TH 2P 2.54,KH-2.54PH180-1X2P-L11.5,Kinghelm,C2905434,
